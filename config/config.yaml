@@ -1,0 +1,33 @@
+data:
+  raw_path: "data/raw/heart.csv"
+  target_col: "HeartDisease"
+  numeric_cols:
+    - Age
+    - RestingBP
+    - Cholesterol
+    - FastingBS
+    - MaxHR
+    - Oldpeak
+  categorical_cols:
+    - Sex
+    - ChestPainType
+    - RestingECG
+    - ExerciseAngina
+    - ST_Slope
+
+split:
+  test_size: 0.2
+  random_state: 42
+
+models:
+  logistic_regression:
+    max_iter: 1000
+    C: 1.0
+  random_forest:
+    n_estimators: 200
+    max_depth: null
+
+output:
+  metrics_csv: "results/tables/model_metrics.csv"
+  roc_plot: "results/figures/roc_comparison.png"
+  cm_plot: "results/figures/confusion_matrices.png"
