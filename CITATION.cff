@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Heart Disease Risk Prediction"
+abstract: "Klasifikasi risiko penyakit jantung menggunakan Heart Failure Prediction Dataset (918 sampel, 11 fitur klinis)"
+type: software
+authors:
+  - given-names: "Muhammad Daffa"
+    family-names: "Indra"
+    email: "daffaindra88@gmail.com"
+    orcid: "https://orcid.org/0009-0005-6916-1376"
+repository-code: "https://github.com/Daffa11082006/heart-disease-risk-prediction"
+license: MIT
+version: 0.1.0
+date-released: "2026-12-29"
