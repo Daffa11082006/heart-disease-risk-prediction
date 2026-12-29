@@ -24,4 +24,4 @@ pyyaml = ">=6.0.5,<7"
 check = { cmd = "python --version && quarto --version", description = "Check that the tools work" }
 # `reproduce` must rebuild every result from the raw data with one command.
 # The lessons replace this placeholder with real steps.
-reproduce = { cmd = "python -c \"print('Nothing to reproduce yet: add your steps to the reproduce task in pixi.toml')\"", description = "Rebuild all results from raw data" }
+reproduce = { cmd = "sha256sum -c metadata/checksums.sha256 && python scripts/train_models.py && quarto render reports/heart-disease-report.qmd", description = "Verify data, train models, and render report" }
