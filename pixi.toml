@@ -16,6 +16,9 @@ ipykernel = ">=7"
 pandas = ">=2"
 matplotlib = ">=3.9"
 papermill = ">=2.6"   # Quarto needs it for report parameters (-P)
+scikit-learn = ">=1.10.0,<2"
+seaborn = ">=0.13.2,<0.14"
+pyyaml = ">=6.0.5,<7"
 
 [tasks]
 check = { cmd = "python --version && quarto --version", description = "Check that the tools work" }
